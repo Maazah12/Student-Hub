@@ -1,101 +1,101 @@
 <!DOCTYPE html>
-<html lang="en us">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Webpage</title>
+    <title>Student Hub | HTML &amp; CSS Project</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <style>
-        .styled-hr{
-            border: 0;
-            height: 10px;
-            background-color: white
-        }
-    </style>
-    <h1>Welcome To My HTML Assingment</h1>
-    <p>This page demonstrates the use of tables, forms, images and various HTML elements.</p>
-    <hr class="styled-hr">
-    <h2 id="Contact-Form">Contact Form</h2>
-    <form action="Submit" method="post">
-        <input type="text" placeholder="Enter Your Name" required><br>
-        <br>
-        <input type="email" placeholder="Enter Your Email"required><br>
-        <br>
-        <input type="number" placeholder="Enter Your Number"required><br>
-        <br>
-        <input type="password" placeholder="Enter Your Password"required><br>
-        <br>
-        <input type="submit"></input>
-    </form>
-    <hr class="styled-hr">
-    <h2>Student Marks Table</h2>
-    <p>Below is a table showing the students along with their marks abd profile pictures.</p>
+    <nav>
+        <strong>Student Hub</strong>
+        <div>
+            <a href="#contact">Contact</a>
+            <a href="#marks">Marks</a>
+            <a href="#science">Science</a>
+            <a href="#lists">Lists</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+    </nav>
 
-    <table border="1" cellspacing="0" cellpadding="10">
-        <tr>
-            <th><b>Profile Picture</b></th>
-            <th><b>Name</b></th>
-            <th><b>Math</b></th>
-            <th><b>Science</b></th>
-        </tr>
-        <tr>
-            <td><img src="hamza.png" alt="" height="50" width="50"> </td>
-            <td>Hamza</td>
-            <td>64</td>
-            <td>80</td>
-        </tr>
-        <tr>
-            <td><img src="ali.png" alt="" height="45" width="45"></td>
-            <td>Ali</td>
-            <td>75</td>
-            <td>95</td>
-        </tr>
-        <tr>
-            <td><img src="samina.png" alt="" height="45" width="50"></td>
-            <td>Samina</td>
-            <td>70</td>
-            <td>85</td>
-        </tr>
+    <header>
+        <h1>Welcome to My HTML Assignment</h1>
+        <p>This page demonstrates the use of tables, forms, images and various HTML elements.</p>
+        <a class="button" href="#marks">View student marks</a>
+    </header>
 
-    </table>
-    <hr class="styled-hr">
-    
-    <h2>Anchor Links</h2>
-    <p>Use the following Links to navigate:</p>
-    <h3><a href="#contact form">Jump to contact form</a></h3>
-    <h3><a href="https://www.google.com" target="_blank">Go to Google</a></h3>
-    <hr class="styled-hr">
-    
-    <h2>Subscript And Superscript</h2>
-    <p>Chemical formula often use subscript, such as H<sub>2</sub>O for water. In physics, the equation E=mc<sup>2</sup> is a famous examples use by superscript.</p>
-    <hr class="styled-hr">
-    <h2>Lists</h2>
-    <h3>Ordered Lists - Favorite Fruits</h3>
-    <ol type="1">
-        <li>Mango</li>
-        <li>Orange</li>
-        <li>Pineapple</li>
-    </ol>
-    <h3>Unordered Lists - Hobbies</h3>
-    <ul>
-        <li>Cricket</li>
-        <li>Travelling</li>
-        <li>Watching Documentries</li>
-    </ul>
-    <hr class="styled-hr">
+    <main>
+        <section id="marks">
+            <h2>Student Marks Table</h2>
+            <p>Students with their marks and profile pictures.</p>
+            <div class="scroll">
+                <table>
+                    <tr><th>Profile Picture</th><th>Name</th><th>Math</th><th>Science</th></tr>
+                    <tr><td><img src="images/hamza.png" alt="Hamza"></td><td>Hamza</td><td>64</td><td>80</td></tr>
+                    <tr><td><img src="images/ali.png" alt="Ali"></td><td>Ali</td><td>75</td><td>95</td></tr>
+                    <tr><td><img src="images/samina.png" alt="Samina"></td><td>Samina</td><td>70</td><td>85</td></tr>
+                </table>
+            </div>
+        </section>
 
-    <h2>Image Showcase</h2>
-    <p>Here are some samples images:</p>
-    <img src="images 1.jpg" alt=""
-    height="300"
-    width="300">
-    <br><br>
-    <hr  class="styled-hr">
-    <img src="images.jpg" alt=""
-    height="300"
-    width="300">
+        <section id="contact">
+            <h2>Contact Form</h2>
+            <form action="#">
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Enter your name" required>
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="Enter your email" required>
+                <label for="phone">Phone number</label>
+                <input id="phone" type="tel" placeholder="03XX XXXXXXX" required>
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="Enter your password" required>
+                <input type="submit" value="Send message">
+            </form>
+        </section>
 
+        <section id="science">
+            <h2>Subscript and Superscript</h2>
+            <p>Chemical formulas often use subscript, such as H<sub>2</sub>O for water.</p>
+            <p>In physics, the equation E = mc<sup>2</sup> is a famous example of superscript.</p>
+        </section>
+
+        <section id="lists" class="columns">
+            <div>
+                <h2>Favorite Fruits</h2>
+                <ol>
+                    <li>Mango</li>
+                    <li>Orange</li>
+                    <li>Pineapple</li>
+                </ol>
+            </div>
+            <div>
+                <h2>Hobbies</h2>
+                <ul>
+                    <li>Cricket</li>
+                    <li>Travelling</li>
+                    <li>Watching documentaries</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Image Showcase</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="images/color-splash.jpg" alt="Colorful paint splash on a black background">
+                    <figcaption>Color splash</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/city-street.jpg" alt="City street between tall buildings at sunset">
+                    <figcaption>City street at sunset</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="https://www.google.com" target="_blank" rel="noopener">Go to Google</a></p>
+        <p><a href="#">Back to top</a></p>
+    </footer>
 </body>
 </html>
