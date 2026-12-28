@@ -24,4 +24,4 @@ HTML5 and CSS3
 Extract the ZIP file and open `index.html` in any modern browser.
 
 ## Author
-Your Name, Roll Number, Class
+Maaz Ahmed Khan
